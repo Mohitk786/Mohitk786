@@ -12,8 +12,6 @@ Reviews pull requests on open/push and posts inline comments. Webhooks are verif
 **[token-bucket-limiter](https://github.com/Mohitk786/Rate-Limiter)** · Express middleware · Redis, Lua<br>
 A distributed rate limiter. The refill-and-decrement step runs as one Lua script inside Redis, so the decision stays atomic across any number of Node processes. No race conditions, no extra lock layer.
 
-**[lunacal-mcp](https://github.com/Mohitk786/lunacal-mcp)** · MCP server · TypeScript, Docker<br>
-Lets AI assistants check availability and book meetings on Lunacal through the Model Context Protocol.
 
 **[Who's #1](https://whos1.bid)** · live<br>
 One leaderboard spot. Pay to take it, and anyone can outbid you. A small experiment in getting attention for a simple product. Its sibling, [WorldMap](https://worldmap.whos1.bid), lets you claim territory on a map.
